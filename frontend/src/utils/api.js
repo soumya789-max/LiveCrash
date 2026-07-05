@@ -1,4 +1,4 @@
-const DEFAULT_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:5001';
+const DEFAULT_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? 'https://livecrash.onrender.com';
 
 function buildUrl(endpoint) {
   if (/^https?:\/\//i.test(endpoint)) {

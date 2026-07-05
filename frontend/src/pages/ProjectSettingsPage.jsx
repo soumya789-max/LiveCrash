@@ -39,7 +39,7 @@ export default function ProjectSettingsPage() {
     projectId: "${id}",
   };
 </script>
-<script src="http://localhost:5000/sdk/livecrash.js" async></script>`;
+<script src="https://livecrash.onrender.com/sdk/livecrash.js" async></script>`;
     
     navigator.clipboard.writeText(snippet);
     setCopied(true);
@@ -62,7 +62,7 @@ export default function ProjectSettingsPage() {
     projectId: "${id}",
   };
 </script>
-<script src="http://localhost:5000/sdk/livecrash.js" async></script>`;
+<script src="https://livecrash.onrender.com/sdk/livecrash.js" async></script>`;
 
   return (
     <AppShell>

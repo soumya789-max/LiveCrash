@@ -11,7 +11,9 @@ dotenv.config();
 const app = express();
 
 // Standard Express Middlewares
-app.use(cors());
+app.use(cors({
+origin:'*'
+}));
 app.use(express.json());
 
 // Route Registrations

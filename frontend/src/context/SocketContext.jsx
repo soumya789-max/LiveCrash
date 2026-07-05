@@ -17,7 +17,7 @@ export function SocketProvider({ children }) {
       return undefined;
     }
 
-    const socket = io(import.meta.env.VITE_SOCKET_URL ?? 'http://localhost:5000', {
+    const socket = io(import.meta.env.VITE_SOCKET_URL ?? 'https://livecrash.onrender.com', {
       auth: { token },
       transports: ['websocket'],
       autoConnect: true,
