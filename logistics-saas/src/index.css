@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #F8F7F5;
+  --color-bg-secondary: #F4F2EF;
+  --color-bg-card: #FFFFFF;
+  
+  --color-brand-navy: #1D2846;
+  --color-brand-navy-light: #24345A;
+  --color-brand-orange: #E86C42;
+  
+  --color-text-primary: #121212;
+  --color-text-secondary: #545454;
+  --color-text-muted: #7B7B7B;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: 'Satoshi', 'General Sans', 'Inter', system-ui, sans-serif;
+  
+  --radius-3xl: 24px;
+  --radius-2xl: 18px;
+}
+
+/* Base custom font family configurations */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Interactive Cursor radial spotlight */
+.cursor-light {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(232, 108, 66, 0.08) 0%, rgba(232, 108, 66, 0) 70%);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 99;
+}
